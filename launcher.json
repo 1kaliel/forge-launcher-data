@@ -42,9 +42,11 @@
       "port": 27115,
       "region": "EU",
       "language": "it",
-      "about": "Nuovo server di roleplay in italiano, in arrivo. Seguici su Discord per l'apertura.",
+      "about": "Roleplay in italiano: lezioni, Case e una Hogwarts viva.",
+      "status": "http://play.incantum.rathforge.com:27115/",
       "discord": "https://discord.gg/WvzVK33GcG",
-      "comingSoon": true
+      "modsFile": "mods-incantum.json",
+      "modsSha256": "3d753de3c578e5326fddbe814267e76dfd1737355202b6647d3204a78a7920b3"
     }
   ],
   "modsFile": "mods.json",
