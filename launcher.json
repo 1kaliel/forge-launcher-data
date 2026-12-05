@@ -20,7 +20,9 @@
       "status": "http://104.234.224.228:27115/",
       "discord": "https://discord.gg/pZ6SCMchjz",
       "modsFile": "mods-br.json",
-      "modsSha256": "429a431192b930180f4b3a1bcad4496acbbfb727591b93c95db2e6eb8d6174c1"
+      "modsSha256": "429a431192b930180f4b3a1bcad4496acbbfb727591b93c95db2e6eb8d6174c1",
+      "website": "https://chronix.rathforge.com/br",
+      "rules": "https://chronix.rathforge.com/br/rules"
     },
     {
       "id": "esp",
@@ -33,7 +35,9 @@
       "status": "http://141.94.99.199:27115/",
       "discord": "https://discord.gg/chronixes",
       "modsFile": "mods-es.json",
-      "modsSha256": "429a431192b930180f4b3a1bcad4496acbbfb727591b93c95db2e6eb8d6174c1"
+      "modsSha256": "429a431192b930180f4b3a1bcad4496acbbfb727591b93c95db2e6eb8d6174c1",
+      "website": "https://chronix.rathforge.com/es",
+      "rules": "https://chronix.rathforge.com/es/rules"
     },
     {
       "id": "incantum",
@@ -46,7 +50,23 @@
       "status": "http://play.incantum.rathforge.com:27115/",
       "discord": "https://discord.gg/WvzVK33GcG",
       "modsFile": "mods-incantum.json",
-      "modsSha256": "3d753de3c578e5326fddbe814267e76dfd1737355202b6647d3204a78a7920b3"
+      "modsSha256": "3d753de3c578e5326fddbe814267e76dfd1737355202b6647d3204a78a7920b3",
+      "website": "https://incantum.rathforge.com/",
+      "rules": "https://incantum.rathforge.com/it/rules"
+    },
+    {
+      "id": "usa",
+      "name": "CHRONIX // USA",
+      "host": "162.246.18.26",
+      "port": 27115,
+      "region": "NA",
+      "language": "en",
+      "about": "New English roleplay server, coming soon. Follow us on Discord for the opening.",
+      "discord": "https://discord.gg/VhUe4Xaaz3",
+      "modsFile": "mods-usa.json",
+      "modsSha256": "429a431192b930180f4b3a1bcad4496acbbfb727591b93c95db2e6eb8d6174c1",
+      "comingSoon": true,
+      "website": "https://chronix.rathforge.com/us"
     }
   ],
   "modsFile": "mods.json",
