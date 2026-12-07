@@ -1300,5 +1300,283 @@
    "sha1": "c1c9edbdbe5b7d5177a1d8274f86262abc0216ca",
    "library": "{\"dateInstalled\":\"2026.11.11-03.02.01\",\"dateUpdated\":\"2026.11.11-03.02.01\",\"status\":\"Normal\",\"pathOnDisk\":\"87986/1414169_7389003\",\"enabled\":true,\"details\":{\"iD\":1414169,\"gameId\":87986,\"gamePopularityRank\":559,\"name\":\"Pookie - Head/Face mod\",\"slug\":\"pookie-head-face-mod\",\"links\":{\"websiteUrl\":\"https://www.curseforge.com/hogwarts-legacy/mods/pookie-head-face-mod\",\"wikiUrl\":\"\",\"issuesUrl\":\"\",\"sourceUrl\":\"\",\"modManagementUrl\":\"\"},\"summary\":\"Head/Face mod\",\"status\":\"Approved\",\"downloadCount\":2679,\"isFeatured\":false,\"classId\":7466,\"primaryCategoryId\":7468,\"categories\":[{\"iD\":7475,\"gameId\":87986,\"name\":\"Visual\",\"slug\":\"visual\",\"uRL\":\"https://www.curseforge.com/hogwarts-legacy/mods/visual\",\"iconUrl\":\"\",\"dateModified\":\"2024.08.28-06.14.10\",\"isClass\":false,\"classId\":7466,\"parentCategoryId\":7466,\"displayIndex\":0},{\"iD\":7468,\"gameId\":87986,\"name\":\"Character\",\"slug\":\"character\",\"uRL\":\"https://www.curseforge.com/hogwarts-legacy/mods/character\",\"iconUrl\":\"\",\"dateModified\":\"2024.08.28-06.13.18\",\"isClass\":false,\"classId\":7466,\"parentCategoryId\":7466,\"displayIndex\":0},{\"iD\":7469,\"gameId\":87986,\"name\":\"Fashion\",\"slug\":\"fashion\",\"uRL\":\"https://www.curseforge.com/hogwarts-legacy/mods/fashion\",\"iconUrl\":\"\",\"dateModified\":\"2024.08.28-06.13.28\",\"isClass\":false,\"classId\":7466,\"parentCategoryId\":7466,\"displayIndex\":0}],\"authors\":[{\"iD\":135297121,\"name\":\"ValerHimiko\",\"uRL\":\"https://www.curseforge.com/members/valerhimiko\"}],\"logo\":{\"iD\":1581820,\"modId\":1414169,\"title\":\"639024017303042785.png\",\"description\":\"\",\"thumbnailUrl\":\"https://87986.media.forgecdn.net/avatars/thumbnails/1581/820/256/256/639024017303042785.png\",\"uRL\":\"https://87986.media.forgecdn.net/avatars/1581/820/639024017303042785.png\"},\"screenshots\":[{\"iD\":1443579,\"modId\":1414169,\"title\":\"face4\",\"description\":\"\",\"thumbnailUrl\":\"https://87986.media.forgecdn.net/attachments/thumbnails/1443/579/310/172/snimek-obrazovky-2025-12-29-164204.png\",\"uRL\":\"https://87986.media.forgecdn.net/attachments/1443/579/snimek-obrazovky-2025-12-29-164204.png\"},{\"iD\":1443571,\"modId\":1414169,\"title\":\"face6\",\"description\":\"\",\"thumbnailUrl\":\"https://87986.media.forgecdn.net/attachments/thumbnails/1443/571/310/172/snimek-obrazovky-2025-12-29-165151.png\",\"uRL\":\"https://87986.media.forgecdn.net/attachments/1443/571/snimek-obrazovky-2025-12-29-165151.png\"},{\"iD\":1443569,\"modId\":1414169,\"title\":\"face5\",\"description\":\"\",\"thumbnailUrl\":\"https://87986.media.forgecdn.net/attachments/thumbnails/1443/569/310/172/snimek-obrazovky-2025-12-29-164445.png\",\"uRL\":\"https://87986.media.forgecdn.net/attachments/1443/569/snimek-obrazovky-2025-12-29-164445.png\"},{\"iD\":1443566,\"modId\":1414169,\"title\":\"face3\",\"description\":\"\",\"thumbnailUrl\":\"https://87986.media.forgecdn.net/attachments/thumbnails/1443/566/310/172/snimek-obrazovky-2025-12-29-164012.png\",\"uRL\":\"https://87986.media.forgecdn.net/attachments/1443/566/snimek-obrazovky-2025-12-29-164012.png\"},{\"iD\":1443563,\"modId\":1414169,\"title\":\"face2\",\"description\":\"\",\"thumbnailUrl\":\"https://87986.media.forgecdn.net/attachments/thumbnails/1443/563/310/172/snimek-obrazovky-2025-12-29-163940.png\",\"uRL\":\"https://87986.media.forgecdn.net/attachments/1443/563/snimek-obrazovky-2025-12-29-163940.png\"},{\"iD\":1443562,\"modId\":1414169,\"title\":\"face1\",\"description\":\"\",\"thumbnailUrl\":\"https://87986.media.forgecdn.net/attachments/thumbnails/1443/562/310/172/snimek-obrazovky-2025-12-29-163851.png\",\"uRL\":\"https://87986.media.forgecdn.net/attachments/1443/562/snimek-obrazovky-2025-12-29-163851.png\"}],\"videos\":[],\"mainFileId\":7389003,\"latestFiles\":[{\"iD\":7389003,\"gameId\":87986,\"modId\":1414169,\"isAvailable\":true,\"displayName\":\"pookie  headface mod-windows.zip\",\"filename\":\"pookie  headface mod-windows.zip\",\"releaseType\":\"Release\",\"fileStatus\":\"Approved\",\"hashes\":[{\"value\":\"c1c9edbdbe5b7d5177a1d8274f86262abc0216ca\",\"algo\":\"Sha1\"},{\"value\":\"e545dfa47b5e1e5071d0b8c7e82002e1\",\"algo\":\"Md5\"}],\"fileDate\":\"2025.12.28-16.13.51\",\"fileLength\":14159233,\"fileSizeOnDisk\":70022205,\"downloadCount\":1,\"downloadUrl\":\"https://edge.forgecdn.net/files/7389/3/pookie%20%20headface%20mod-windows.zip\",\"gameVersions\":[\"1.0\"],\"sortableGameVersions\":[{\"gameVersionName\":\"1.0\",\"gameVersionPadded\":\"0000000001.0000000000\",\"gameVersion\":\"1.0\",\"gameVersionReleaseDate\":\"2024.08.28-00.00.00\",\"gameVersionTypeId\":78259}],\"dependencies\":[],\"exposeAsAlternative\":false,\"parentProjectFileId\":0,\"alternateFileId\":0,\"isServerPack\":false,\"serverPackFileId\":0,\"fileFingerprint\":290469239,\"modules\":[{\"name\":\"Pookie.uplugin\",\"fingerprint\":990792902},{\"name\":\"Content\",\"fingerprint\":2404120157}],\"cookingInfo\":{\"cookerVersion\":\"\"}}],\"latestFilesIndexes\":[{\"gameVersion\":\"1.0\",\"fileId\":7389003,\"filename\":\"pookie  headface mod-windows.zip\",\"releaseType\":\"Release\",\"gameVersionTypeId\":78259,\"modLoader\":\"Any\"}],\"dateCreated\":\"2025.12.31-14.49.00\",\"dateModified\":\"2025.12.30-09.07.48\",\"dateReleased\":\"2025.12.28-16.13.51\",\"allowModDistribution\":false,\"isAvailable\":true,\"ratingDetails\":{\"rating\":81.25,\"totalRatings\":16,\"positiveRatings\":13,\"score\":\"Positive\"},\"premiumDetails\":{\"isPremium\":false,\"isFreemium\":false,\"tierPrice\":0,\"currencySymbol\":\"\",\"platformData\":{\"productId\":\"\"},\"discountData\":{\"discountPrice\":0,\"percent\":0,\"endDate\":\"0001.01.01-00.00.00\",\"platformData\":{\"productId\":\"\"}}}},\"installedFile\":{\"iD\":7389003,\"gameId\":87986,\"modId\":1414169,\"isAvailable\":true,\"displayName\":\"pookie  headface mod-windows.zip\",\"filename\":\"pookie  headface mod-windows.zip\",\"releaseType\":\"Release\",\"fileStatus\":\"Approved\",\"hashes\":[{\"value\":\"c1c9edbdbe5b7d5177a1d8274f86262abc0216ca\",\"algo\":\"Sha1\"},{\"value\":\"e545dfa47b5e1e5071d0b8c7e82002e1\",\"algo\":\"Md5\"}],\"fileDate\":\"2025.12.28-16.13.51\",\"fileLength\":14159233,\"fileSizeOnDisk\":70022205,\"downloadCount\":1,\"downloadUrl\":\"https://edge.forgecdn.net/files/7389/3/pookie%20%20headface%20mod-windows.zip\",\"gameVersions\":[\"1.0\"],\"sortableGameVersions\":[{\"gameVersionName\":\"1.0\",\"gameVersionPadded\":\"0000000001.0000000000\",\"gameVersion\":\"1.0\",\"gameVersionReleaseDate\":\"2024.08.28-00.00.00\",\"gameVersionTypeId\":78259}],\"dependencies\":[],\"exposeAsAlternative\":false,\"parentProjectFileId\":0,\"alternateFileId\":0,\"isServerPack\":false,\"serverPackFileId\":0,\"fileFingerprint\":290469239,\"modules\":[{\"name\":\"Pookie.uplugin\",\"fingerprint\":990792902},{\"name\":\"Content\",\"fingerprint\":2404120157}],\"cookingInfo\":{\"cookerVersion\":\"\"}},\"latestUpdatedFile\":{\"iD\":7389003,\"gameId\":87986,\"modId\":1414169,\"isAvailable\":true,\"displayName\":\"pookie  headface mod-windows.zip\",\"filename\":\"pookie  headface mod-windows.zip\",\"releaseType\":\"Release\",\"fileStatus\":\"Approved\",\"hashes\":[{\"value\":\"c1c9edbdbe5b7d5177a1d8274f86262abc0216ca\",\"algo\":\"Sha1\"},{\"value\":\"e545dfa47b5e1e5071d0b8c7e82002e1\",\"algo\":\"Md5\"}],\"fileDate\":\"2025.12.28-16.13.51\",\"fileLength\":14159233,\"fileSizeOnDisk\":70022205,\"downloadCount\":1,\"downloadUrl\":\"https://edge.forgecdn.net/files/7389/3/pookie%20%20headface%20mod-windows.zip\",\"gameVersions\":[\"1.0\"],\"sortableGameVersions\":[{\"gameVersionName\":\"1.0\",\"gameVersionPadded\":\"0000000001.0000000000\",\"gameVersion\":\"1.0\",\"gameVersionReleaseDate\":\"2024.08.28-00.00.00\",\"gameVersionTypeId\":78259}],\"dependencies\":[],\"exposeAsAlternative\":false,\"parentProjectFileId\":0,\"alternateFileId\":0,\"isServerPack\":false,\"serverPackFileId\":0,\"fileFingerprint\":290469239,\"modules\":[{\"name\":\"Pookie.uplugin\",\"fingerprint\":990792902},{\"name\":\"Content\",\"fingerprint\":2404120157}],\"cookingInfo\":{\"cookerVersion\":\"\"}},\"dynamicContent\":false}"
   }
- ]
+ ],
+ "clothingFix": {
+  "packs": [
+   {
+    "folder": "A-Demi",
+    "id": "1452693",
+    "fileId": 7981182,
+    "stem": "A-Demipakchunk0-WindowsNoEditor",
+    "chunks": [
+     42,
+     53,
+     79,
+     82,
+     85,
+     88,
+     91,
+     94,
+     150,
+     153,
+     156,
+     159,
+     163,
+     181,
+     184,
+     187,
+     190,
+     193,
+     196
+    ],
+    "utoc": {
+     "source": "b81a9522303cb6756cfd13188963812e8920982b17d794d6998a44c1a24ef9f0",
+     "target": "f71ecf60004670123bc9a474e2524f782ce014fc44b79156c7fff6546946b060",
+     "delta": 0
+    },
+    "ucas": {
+     "source": "e36202d03184a82be25f72b8192b84ca7c5888ae1b13a1eb7604cf606d2e605c",
+     "target": "d7ec2accdf1ea1b69046f8f0a1c8a8318c36d8b5c600a344550e846b2e93d424",
+     "delta": 0
+    }
+   },
+   {
+    "folder": "cosmiccollection",
+    "id": "1235999",
+    "fileId": 6450236,
+    "stem": "cosmiccollectionpakchunk0-WindowsNoEditor",
+    "chunks": [
+     78
+    ],
+    "utoc": {
+     "source": "5403cd5dea3a964cc393bed9ccc9fb170a277a5b39122d92b54dfc86fb4492c8",
+     "target": "b718049298bcfcd11c8f08d15f78fb610f808bd8024ba60913be82e2e024e6c3",
+     "delta": 12
+    },
+    "ucas": {
+     "source": "e0c19e7f6ceb004c94ca8559f33fde532d853d52bfa309e54661342e123b1135",
+     "target": "2f61c772f90f979150d1b45438abfcbccfa31a435fc68900377b47eccbb1a9e1",
+     "delta": 28672
+    }
+   },
+   {
+    "folder": "DarkArtsWardrobe",
+    "id": "1126372",
+    "fileId": 6032314,
+    "stem": "DarkArtsWardrobepakchunk0-WindowsNoEditor",
+    "chunks": [
+     15,
+     24,
+     26
+    ],
+    "utoc": {
+     "source": "d80d27ce67b3d07ec164ca5d3a56c6807e95b3b87b417a2b89308f9814aa39fb",
+     "target": "e30400bc085678659fe023c827cfda0c3b15d1813b681d6229b638e38f5ba66f",
+     "delta": -432
+    },
+    "ucas": {
+     "source": "8df6257c4d668315f3a4cf04860c770321d20ca62825b1defba3b7867d7ffb47",
+     "target": "93a9a6041e1d1c9550f93bc2668d543a9e97d3f3b76c8fbd6870d925863a64f1",
+     "delta": -2406400
+    }
+   },
+   {
+    "folder": "DurmstrangUniform",
+    "id": "1173325",
+    "fileId": 6063580,
+    "stem": "DurmstrangUniformpakchunk0-WindowsNoEditor",
+    "chunks": [
+     15
+    ],
+    "utoc": {
+     "source": "1e52c5771a7e5b06cc27980c4f794d4ee9425ed8492f6ac850aafeda0da569db",
+     "target": "001e4ce985aa4111ec42d732cad01de41d09c6d7f054feb227e4b942e9a0d1dd",
+     "delta": -108
+    },
+    "ucas": {
+     "source": "38423b8adb728e6fe22fc309f95a17a9f06393ece04083595d727012737b14cd",
+     "target": "32a8d8cec162cd139a93e9d5ff86f85855009ae65e6adeacc2b7771d4322ae61",
+     "delta": -587776
+    }
+   },
+   {
+    "folder": "InfinityRingFemale",
+    "id": "1223855",
+    "fileId": 6711370,
+    "stem": "InfinityRingFemalepakchunk0-WindowsNoEditor",
+    "chunks": [
+     64,
+     66
+    ],
+    "utoc": {
+     "source": "087baa3643f918d5fee35466395b72c1f8e7d95883ab4889a3b5a039d3f2ffbf",
+     "target": "adf56ca7e83cbe2a28d138e478a7c9ae69fc82d60f8f815d7ac0875b966fd12b",
+     "delta": 540
+    },
+    "ucas": {
+     "source": "fbc2dd85a9518171e5581314590bb47da58a25e307b06c60ea217359b15915e1",
+     "target": "065cabe1e7370d00b63ca922f019a3f3fc4d399d51e44f18d7a717774d42e810",
+     "delta": 2973696
+    }
+   },
+   {
+    "folder": "LunasOutfitMod",
+    "id": "1226226",
+    "fileId": 6438162,
+    "stem": "LunasOutfitModpakchunk0-WindowsNoEditor",
+    "chunks": [
+     9,
+     37
+    ],
+    "utoc": {
+     "source": "610881f3bfdccb83854aa0827e23c026660f7e05c4559d02276a42441d3d7adb",
+     "target": "986d43008f914a702ca8e2a5338669362b6472f946ece501e4d81b9027a54e9f",
+     "delta": -84
+    },
+    "ucas": {
+     "source": "91735e715b54bbf199fd462dde477bc2f2d302826bb622e5e518f89ef7f1792e",
+     "target": "456ab56b277e9e4d0e7b8dc296972ee05e0c6664ac3ed548f7656b50892c17e8",
+     "delta": -460800
+    }
+   },
+   {
+    "folder": "ModernWardrobe",
+    "id": "1126608",
+    "fileId": 6014244,
+    "stem": "ModernWardrobepakchunk0-WindowsNoEditor",
+    "chunks": [
+     4,
+     10,
+     16,
+     19,
+     25
+    ],
+    "utoc": {
+     "source": "f8ce9df8a75ffaba6323739488843d08af0398f54ebcdb347659a900788bb378",
+     "target": "e06baf606fac050045ee46f9869a470bb09043c4b9e27c0aa3272cc27b0a4609",
+     "delta": -408
+    },
+    "ucas": {
+     "source": "ac026574a7f023a7ebde95cdf4dd27293751873adeb990831ca34980f98598ac",
+     "target": "5636f208ad4736fd5b5bf5292f7d0f3af3ac666a95d9cea7e8dd3c0901340abd",
+     "delta": -2320384
+    }
+   },
+   {
+    "folder": "pajamas_for_MC",
+    "id": "1381950",
+    "fileId": 7279396,
+    "stem": "pajamas_for_MCpakchunk0-WindowsNoEditor",
+    "chunks": [
+     188,
+     191,
+     196,
+     210,
+     220
+    ],
+    "utoc": {
+     "source": "937493c5a79d0e0dc6130c463544125bd0d4e10d52a8b97cb97041dba14c632d",
+     "target": "9b38a7305e36a04ea4a651099af45434b6cbc412a85dfc2abd64e5712c71d38a",
+     "delta": -1056
+    },
+    "ucas": {
+     "source": "4f98f3c9608ab859b18ffd1934708c35eab78ca85f9a69673388d15dc63a2fde",
+     "target": "82de8462cf84dc6947f78a5a4c96a22c12211319bc3e0d7436187c80e31dcfc8",
+     "delta": -5742592
+    }
+   },
+   {
+    "folder": "StylishGryffindorUniforms",
+    "id": "1237795",
+    "fileId": 6890062,
+    "stem": "StylishGryffindorUniformspakchunk0-WindowsNoEditor",
+    "chunks": [
+     82,
+     84,
+     85,
+     86,
+     87,
+     88,
+     91
+    ],
+    "utoc": {
+     "source": "c2e03f0dccdc95970f3be2b11bf48968225137cd6457e213e52f3ed61f8d2787",
+     "target": "0e2235a499729ad82e2dcb2bff58effba46b89a118b198bd57477bfa6690c296",
+     "delta": 60
+    },
+    "ucas": {
+     "source": "605a14797ba74072722870751f3645fb22a5610038a2e9d6d3d2fe98d8593d61",
+     "target": "f9594d04fce8e76096153b73f1a4b2088d084c586dca4a7b2d2947ac2065fcc1",
+     "delta": 282624
+    }
+   },
+   {
+    "folder": "StylishRavenclawUniforms",
+    "id": "1285875",
+    "fileId": 6893958,
+    "stem": "StylishRavenclawUniformspakchunk0-WindowsNoEditor",
+    "chunks": [
+     83,
+     85,
+     86,
+     87,
+     88,
+     91
+    ],
+    "utoc": {
+     "source": "abdd54808e0704462968796c93167df85558b867274ff6208fc75b3856ea8840",
+     "target": "0a6b8961a37a20e3780de00b441f7040393d03501364845b06981fca6ee1c120",
+     "delta": 60
+    },
+    "ucas": {
+     "source": "72606d1b8d6f70d53f418a06a260246164eb6edc866470720fefc98d7c050707",
+     "target": "f9b93183a9816e49ae46495fe23464f49e79566a6183881831e46ce138e889ca",
+     "delta": 247808
+    }
+   },
+   {
+    "folder": "StylishUniformsHufflepuff",
+    "id": "1288225",
+    "fileId": 6894140,
+    "stem": "StylishUniformsHufflepuffpakchunk0-WindowsNoEditor",
+    "chunks": [
+     82,
+     84,
+     85,
+     86,
+     87,
+     91
+    ],
+    "utoc": {
+     "source": "e47b0fd35660d233fab360aa59452f3268bb78297930528aae8e73c66f217b68",
+     "target": "099bb5b4061eaaa78bf4df354ee3f19bd81627730d0c43888e5db7d6318b2261",
+     "delta": 60
+    },
+    "ucas": {
+     "source": "a636eb187e71cce49d95a8b0d9a04266d6c736d6eecde0e95c77c9f9999bc2ff",
+     "target": "4798ca2afd809d481eac360786618f2611ffbe131deee65e774727c743198acb",
+     "delta": 247808
+    }
+   },
+   {
+    "folder": "whimsicalmagicstyles",
+    "id": "1218503",
+    "fileId": 6438059,
+    "stem": "whimsicalmagicstylespakchunk0-WindowsNoEditor",
+    "chunks": [
+     104
+    ],
+    "utoc": {
+     "source": "efe78780ee3bfe9e9c3a35169574d679df50a80393d3bdf1e1db1488830b85a4",
+     "target": "3c7f2f0bcd8002a9b8ed1f0c18aaaf0313be23b63a6d6c636197bc098acef1b2",
+     "delta": 12
+    },
+    "ucas": {
+     "source": "bfcb83a77a2857dcbcce8487d6bc0b0e61bf2edc37f713568d8e8432f44cd8e6",
+     "target": "c41001e010ccd63454f474cbef21011bec5cd050ce7a2de4785d1729e95faa02",
+     "delta": 28672
+    }
+   }
+  ]
+ }
 }
