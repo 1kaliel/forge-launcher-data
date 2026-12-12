@@ -2,10 +2,10 @@
   "schema": 1,
   "minLauncher": "0.6.0",
   "build": {
-    "version": "1.17.4",
-    "url": "https://github.com/1kaliel/forge-launcher-data/releases/download/hmp-1.17.4/ArcaneMP-1.17.4.zip",
-    "sha256": "c6eb88b2d44d703021a0bd674849c18ac3234c1ce08ea5052a92bad880f19e82",
-    "bytes": 446733927,
+    "version": "1.18.1",
+    "url": "https://github.com/1kaliel/forge-launcher-data/releases/download/hmp-1.18.1/ArcaneMP-1.18.1.zip",
+    "sha256": "250a87de65ffd28ba355cdc6cb59192b0d5ccfa8293811ccbf4efdaa125d921b",
+    "bytes": 446967304,
     "linkExpires": ""
   },
   "servers": [
