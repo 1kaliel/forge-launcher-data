@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "minLauncher": "0.6.0",
+  "minLauncher": "0.11.2",
   "build": {
     "version": "1.19.3",
     "url": "https://github.com/1kaliel/forge-launcher-data/releases/download/hmp-1.19.3/ArcaneMP-1.19.3.zip",
