@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "minLauncher": "0.6.0",
+  "minLauncher": "0.11.2",
   "build": {
     "version": "1.19.3",
     "url": "https://github.com/1kaliel/forge-launcher-data/releases/download/hmp-1.19.3/ArcaneMP-1.19.3.zip",
@@ -20,7 +20,7 @@
       "status": "http://104.234.224.228:27115/",
       "discord": "https://discord.gg/pZ6SCMchjz",
       "modsFile": "mods-br.json",
-      "modsSha256": "c964abeacacc7adad7392e067bd711a38a55216c0c54ef9e8bc665b32f289999",
+      "modsSha256": "5646ca66ac209af7bbb9094745d55a1ab6d2eeab90da9231d864921c8f684f5b",
       "website": "https://chronix.rathforge.com/br",
       "rules": "https://chronix.rathforge.com/br/rules"
     },
