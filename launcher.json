@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "minLauncher": "0.12.6",
+  "minLauncher": "0.12.7",
   "build": {
     "version": "1.20.0",
     "url": "https://github.com/1kaliel/forge-launcher-data/releases/download/hmp-1.20.0/ArcaneMP-1.20.0.zip",
@@ -20,7 +20,7 @@
       "status": "http://104.234.224.228:27115/",
       "discord": "https://discord.gg/pZ6SCMchjz",
       "modsFile": "mods-br.json",
-      "modsSha256": "6067f8afff2ff7043002fe4755048354cfccda6562f02bb6dc5b094a1a635a3f",
+      "modsSha256": "29051b254588d6f724cd29b0614966c96fe05e3694fa79ee562eed5f3f9747d3",
       "website": "https://chronix.rathforge.com/br",
       "rules": "https://chronix.rathforge.com/br/rules"
     },
