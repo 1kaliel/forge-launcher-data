@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "minLauncher": "0.12.7",
+  "minLauncher": "0.12.9",
   "build": {
     "version": "1.21.1",
     "url": "https://github.com/1kaliel/forge-launcher-data/releases/download/hmp-1.21.1/ArcaneMP-1.21.1.zip",
